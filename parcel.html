@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}
+  liste des colis - colisApp
+{% endblock %}
+
+{% block content %}
+  <h1>Liste des colis</h1>
+  
+<h1>colis liste</h1>
+<ul>
+    {% for c  in colis  %}
+      <li>{{ c }}</li>
+    {% endfor %}
+</ul>
+<a href="/">retour</a>
+{% endblock %}

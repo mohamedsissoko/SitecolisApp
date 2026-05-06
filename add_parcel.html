@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+ 
+{% block title %}
+  Ajout de colis - App
+{% endblock  %}
+
+{% block content %}
+  <h2>Ajout de colisApp</h2>
+  <form method="post">
+  {% csrf_token %}
+      {{ form }}
+    <button type="bubmit"> enregistrer</button>
+  </form>
+  <a href="/">retour</a>
+{% endblock  %}

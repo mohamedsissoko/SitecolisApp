@@ -1,0 +1,20 @@
+
+{% extends "base.html" %}
+
+{% block title %}
+  Acceuil - coilApp
+{% endblock  %}
+
+{% block content %}
+<h1>ColisApp</h1>
+        <h3>bienvenu sur mon site web colisproject</h3>
+        {% if nb_colis == 0 %}
+           <p>il n'ya aucun colis</p>
+        {% else %}
+           <p>il y a actuellement {{ nb_colis }} colis dans l'entrepot {{ nom_entrepot }}</p>
+         {% endif %}
+          <a href="/parcel.html"> voir les colis de l' entrepot</a></br>
+
+        <a href="/o"> voir les colis de l'entrepot </a></br>
+    
+{% endblock  %}
